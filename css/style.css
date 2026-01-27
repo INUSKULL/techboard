@@ -22,7 +22,9 @@ p{
     font-family: "Poppins", "sans-serif";
     font-weight: 200;
     text-align: center;
-    width: 792px;
+    max-width: 792px;
+    width: 100%;
+    padding: 0 16px;
     margin: 24px auto 0;
 }
 
@@ -34,8 +36,8 @@ section{
 
 header{
     display: block;
-    justify-content: left;
-    margin: 75px 0 0 360px;
+    justify-content: center;
+    margin-top: 40px;
     padding: 30px;
 }
 
@@ -70,8 +72,10 @@ header{
 
 .imagem{
     display: block;
-    width: 792px;
-    height: 446px;
+    max-width: 792px;
+    width: 100%;
+    max-height: 446px;
+    height: auto;
     margin: auto;
 }
 
@@ -82,7 +86,7 @@ header{
     }
 
     p{
-        width: 648px;
+        max-width: 648px;
     }
 
 }
@@ -99,15 +103,15 @@ header{
 
     p{
         font-size: 20px;
-        width: 340px;
+        max-width: 340px;
     }
 
     .imagem{
-        width: 341px;
-        height: 230px;
+        max-width: 341px;
+        max-height: 230px;
     }
     .botao{
-        width: 251px;
+        max-width: 251px;
         font-size: 20px;
     }
     
